@@ -1,0 +1,66 @@
+*{box-sizing:border-box}
+:root{--pine:#305e48;--line:#cad9cd;color:var(--pine);font:16px/1.55 system-ui,"Noto Sans CJK JP",sans-serif;background:#f3f5ef}
+body{margin:0}
+main{max-width:530px;margin:auto;background:white;padding:16px 16px 22px;box-shadow:0 8px 36px #305e4810}
+header,.progress,#tabs,.stepper,.ai{display:flex;align-items:center}
+header{gap:10px}
+h1,h2{margin:0;font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+h1{font-size:clamp(15px,4.6vw,21px);letter-spacing:.02em}
+button,input,textarea,select{font:inherit;color:inherit;background:white;border:1px solid #a7bbaa;border-radius:10px;min-height:46px;padding:9px 12px;width:100%;min-width:0}
+button,select,summary{cursor:pointer}
+button{font-weight:600;touch-action:manipulation}
+button:active{filter:brightness(.9)}
+#help{margin-left:auto;border:1.8px solid;width:27px;min-height:27px;padding:0;border-radius:50%;line-height:1}
+.progress{gap:14px;margin:10px 2px 14px;font-size:14px}
+.progress div,.progress i{height:7px;border-radius:20px;background:#e9eee8;display:block}
+.progress div{flex:1}
+.progress i{background:#70977b;transition:width .3s}
+
+#about{font:inherit;letter-spacing:inherit;border:0;padding:0;display:flex;align-items:center;gap:8px;min-height:44px;text-decoration:none}
+#about:hover,#meet:hover{text-decoration:underline}
+#meet{display:inline-block;text-decoration:none}
+#about img,#profile img{display:block;width:38px;border-radius:50%}
+#profile{text-align:center}#profile img{width:110px;margin:0 auto 10px}
+nav{display:flex;gap:4px;border-bottom:1px solid #cad9cd;padding:10px 0;margin-bottom:10px}
+nav button{padding:5px 1px;font-size:14px;min-height:40px;border:none}
+nav [aria-current=step]{background:var(--pine);color:white}
+.hero{background:url(./studio.png) no-repeat;background-size:100% 300%;aspect-ratio:3;margin:0 -6px;display:flex;align-items:center;border-radius:14px}
+.speech{position:relative;width:52%;margin:5px 0 5px 3%;padding:6px 9px 9px;background:#fffdf4;border:1px solid #e5cf95;border-radius:15px}
+.speech:after{content:'';position:absolute;right:-6px;top:48%;width:9px;height:9px;transform:rotate(45deg);background:#fffdf4;border:solid #e5cf95;border-width:1px 1px 0 0}
+#meet{font-size:12px;background:#ffdf81;color:#564117;border:0;border-radius:12px;padding:1px 9px;min-height:22px;width:auto}
+.hero h2{font:700 clamp(13px,3.8vw,18px)/1.45 system-ui,sans-serif;margin-top:3px;outline:none;text-wrap:balance;color:#203f34}
+.ai button{background:#edf4eb}
+details{border-color:#cad9cd}
+@media(max-width:360px){header{gap:6px}main{padding-inline:12px}.speech{padding:4px 6px}}
+
+[hidden]{display:none!important}
+body{max-width:530px;margin:auto;background:white;min-height:100vh}
+header{gap:6px}#help{flex:none}h1{font-size:clamp(14px,4.3vw,21px);white-space:nowrap}
+dialog{width:min(92%,410px);max-height:85vh;color:inherit;border:none;border-radius:20px;padding:26px}
+dialog::backdrop{background:#12254066}dialog h2{font-size:24px;margin-bottom:15px}
+.primary,dialog .main{background:var(--pine);color:white;border:0}
+dialog button.main,dialog .primary{margin:20px 0 6px;min-height:55px;font-size:19px;border-radius:13px}
+.section,.result{padding:15px;border:1px solid var(--line);border-radius:16px;margin-bottom:14px}
+.section h2,.result h2{font-size:18px;margin-bottom:14px}
+.grid,.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.full{grid-column:1/-1}
+.field{min-width:0}
+label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
+input,select,textarea{color:#203f34;padding:10px 8px}
+textarea{min-height:84px;resize:vertical}
+.checks{gap:7px;margin:8px 0 15px}
+.check{display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;min-height:44px;padding:8px;border:1px solid var(--line);border-radius:10px;margin:0}
+.check input{width:16px;height:16px;min-height:0;margin:0;flex:none;accent-color:var(--pine)}
+.check:has(:checked){background:#edf4eb;border-color:#70977b}
+.actions{display:flex;gap:8px;margin:10px 0}
+.actions button{flex:1;padding-inline:5px}
+#back{flex:0 0 26%}
+.reset{font-size:14px;border:none;text-decoration:underline;text-underline-offset:4px}
+.hint,footer{color:#506758;font-size:13px}
+footer{margin-top:18px;padding:14px 4px;border-top:1px solid var(--line)}
+#recap{white-space:pre-line;overflow-wrap:anywhere;padding:12px;background:#edf4eb;border-radius:12px;font-size:14px;line-height:1.8}
+#prompt{height:230px;background:#fffaf0;font-size:15px}
+.airow{display:grid;gap:7px}.ai{background:#edf4eb}
+.status{font-size:14px;font-weight:bold}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.check{padding:6px;font-size:12px}}
+@media(max-width:360px){#about{gap:4px;font-size:13px}.checks{grid-template-columns:1fr}}
