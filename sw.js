@@ -1,5 +1,5 @@
-const CACHE_NAME = 'usj-concierge-v2.0.0-refresh1-audit1-guide1-full1-read2-safe3';
-const CORE_ASSETS = ['./answers.js', './index.html', './style.css', './manifest.webmanifest', './kotora-192.png', './kotora-512.png', './studio.png'];
+const CACHE_NAME = 'usj-concierge-v2.0.0-refresh1-audit1-guide1-full1-read2-safe3-plan1';
+const CORE_ASSETS = ['./app.js', './index.html', './style.css', './manifest.webmanifest', './kotora-192.png', './kotora-512.png', './studio.png'];
 const scope = self.registration.scope;
 const assets = new Set(CORE_ASSETS.map(path => new URL(path, scope).href));
 
